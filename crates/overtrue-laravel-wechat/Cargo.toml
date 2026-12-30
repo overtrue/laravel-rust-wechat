@@ -1,0 +1,15 @@
+[package]
+name = "overtrue-laravel-wechat"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+readme.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "WeChat Official Account and Mini Program service provider for Laravel Rust."
+keywords = ["wechat", "weixin", "laravel", "miniapp", "easywechat"]
+
+[dependencies]
+laravel-rust.workspace = true
+overtrue-wechat = { version = "0.1.0", path = "../overtrue-wechat" }
